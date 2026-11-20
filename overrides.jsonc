@@ -50,8 +50,10 @@
         "tab.activeForeground": "#c0caf5",
         "tab.inactiveForeground": "#8089b3",
         "tab.activeBorder": "#73daca",
-        "tab.activeBackground": "#2a3040",           // same as Explorer's inactive selection; inactive tabs stay #16161e
-        "tab.unfocusedActiveBackground": "#20222c",  // dimmer when the editor group isn't focused
+        "tab.activeBackground": "#364a82",           // same blue as Explorer's selected file; inactive tabs stay #16161e
+        "tab.unfocusedActiveBackground": "#2a3040",  // dimmer when the editor group isn't focused
+        // NB: VS Code 1.147's modern UI (workbench.experimental.modernUI, on by default) ignores theme tab colors
+        // and reads only the user's workbench.colorCustomizations; these apply with modern UI off.
 
         // Scrollbars
         "scrollbarSlider.background": "#7aa2f755",
