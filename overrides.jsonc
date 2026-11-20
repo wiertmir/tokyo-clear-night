@@ -38,6 +38,7 @@
         "input.background": "#242c48",
         "input.foreground": "#c0caf5",
         "input.border": "#2d5c46",
+        "selection.background": "#3d59a1",  // selected text in inputs (search box, rename...); default #515c7e40 vanished on input.background
         "focusBorder": "#2d5c4680",
 
         // Activity bar (left icon strip)
@@ -49,6 +50,8 @@
         "tab.activeForeground": "#c0caf5",
         "tab.inactiveForeground": "#8089b3",
         "tab.activeBorder": "#73daca",
+        "tab.activeBackground": "#2a3040",           // same as Explorer's inactive selection; inactive tabs stay #16161e
+        "tab.unfocusedActiveBackground": "#20222c",  // dimmer when the editor group isn't focused
 
         // Scrollbars
         "scrollbarSlider.background": "#7aa2f755",
