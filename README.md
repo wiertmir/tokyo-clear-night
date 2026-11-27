@@ -14,7 +14,7 @@ Traits are italic sea-mist, attributes rust orange, `self` and `Self` light gold
 
 ### JSON, YAML, XML and Jinja
 
-JSON, YAML and XML have muted punctuation, so keys, values and tags stand out. JSON keys are violet at the top level and blue below it, instead of Tokyo Night's colour per depth. Jinja templates (`{{ }}`, `{% %}`, `{# #}`) are highlighted in italic greens inside YAML, HTML, XML, JSON and Python strings, with no extra extension. f-strings are left alone, since `{{` there is an escaped brace. Only single-line tags are recognised.
+JSON, YAML and XML have muted punctuation, so keys, values and tags stand out. JSON and YAML keys are coloured by depth, in five blues that repeat from the sixth level on (Tokyo Night's own per-depth JSON colours are dropped). Jinja templates (`{{ }}`, `{% %}`, `{# #}`) are highlighted in italic greens inside YAML, HTML, XML, JSON and Python strings, with no extra extension. f-strings are left alone, since `{{` there is an escaped brace. Only single-line tags are recognised.
 
 ## Building
 

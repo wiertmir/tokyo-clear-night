@@ -225,12 +225,169 @@
         // JSON, YAML and XML: muted punctuation so keys, values and tags stand out; then Jinja tags
         // (syntaxes/jinja.injection.tmLanguage.json) in italic greens from colors.html.
         {
-            "name": "YAML key",
-            "scope": "entity.name.tag.yaml",
-            "settings": {
-                "foreground": "#7aa2f7",
-                "fontStyle": ""
-            }
+                "name": "Key - depth 0",
+                "scope": [
+                        "source.json support.type.property-name.json",
+                        "source.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#6495ed",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 1",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#9eb9d4",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 2",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#318ce7",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 3",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#8ab9f1",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 4",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#4997d0",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 5",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#6495ed",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 6",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#9eb9d4",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 7",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#318ce7",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 8",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#8ab9f1",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 9",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#4997d0",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 10",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#6495ed",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 11",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#9eb9d4",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 12",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#318ce7",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 13",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#8ab9f1",
+                        "fontStyle": ""
+                }
+        },
+        {
+                "name": "Key - depth 14 (and deeper)",
+                "scope": [
+                        "source.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json meta.structure.dictionary.value.json support.type.property-name.json",
+                        "source.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml meta.map.value.yaml entity.name.tag.yaml"
+                ],
+                "settings": {
+                        "foreground": "#4997d0",
+                        "fontStyle": ""
+                }
         },
         {
             "name": "YAML punctuation",
@@ -314,22 +471,6 @@
             ],
             "settings": {
                 "foreground": "#e0af68"
-            }
-        },
-        {
-            "name": "JSON key - top level",
-            "scope": "source.json meta.structure.dictionary.json support.type.property-name.json",
-            "settings": {
-                "foreground": "#bb9af7",
-                "fontStyle": ""
-            }
-        },
-        {
-            "name": "JSON key - nested",
-            "scope": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json support.type.property-name.json",
-            "settings": {
-                "foreground": "#7aa2f7",
-                "fontStyle": ""
             }
         },
         {
