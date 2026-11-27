@@ -2,7 +2,7 @@
     "name": "tokyo-clear-night",
     "displayName": "Tokyo Clear Night",
     "description": "Tokyo Night with brighter UI chrome and teal accents. Based on Tokyo Night by Enkia.",
-    "version": "0.1.24",
+    "version": "0.1.25",
     "publisher": "wiertmir",
     "author": "wiertmir",
     "license": "MIT",
@@ -18,6 +18,13 @@
                 "label": "Tokyo Clear Night",
                 "uiTheme": "vs-dark",
                 "path": "./themes/tokyo-clear-night-color-theme.json"
+            }
+        ],
+        "grammars": [
+            {
+                "scopeName": "jinja.injection",
+                "path": "./syntaxes/jinja.injection.tmLanguage.json",
+                "injectTo": ["source.python", "source.yaml", "text.html.basic", "text.html.derivative", "text.xml", "source.json", "source.json.comments"]
             }
         ]
     },

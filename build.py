@@ -21,7 +21,9 @@ def build():
     theme = load_jsonc(SRC.read_text())
     over = load_jsonc(OVERRIDES.read_text())
     theme["colors"].update(over.get("colors", {}))
-    theme["tokenColors"] += over.get("tokenColors", [])
+    drop = set(over.get("removeTokenColors", []))
+    assert drop <= {r.get("name") for r in theme["tokenColors"]}, drop  # a renamed rule upstream should fail loudly
+    theme["tokenColors"] = [r for r in theme["tokenColors"] if r.get("name") not in drop] + over.get("tokenColors", [])
     theme.setdefault("semanticTokenColors", {}).update(over.get("semanticTokenColors", {}))
     if "semanticHighlighting" in over:
         theme["semanticHighlighting"] = over["semanticHighlighting"]

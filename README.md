@@ -12,9 +12,13 @@ Traits are italic sea-mist, attributes rust orange, `self` and `Self` light gold
 
 ![Tokyo Clear Night: Rust with traits, derives, macros and self](images/rust.png)
 
+### JSON, YAML, XML and Jinja
+
+JSON, YAML and XML have muted punctuation, so keys, values and tags stand out. JSON keys are violet at the top level and blue below it, instead of Tokyo Night's colour per depth. Jinja templates (`{{ }}`, `{% %}`, `{# #}`) are highlighted in italic greens inside YAML, HTML, XML, JSON and Python strings, with no extra extension. f-strings are left alone, since `{{` there is an escaped brace. Only single-line tags are recognised.
+
 ## Building
 
-The theme is generated from the installed Tokyo Night extension plus `overrides.jsonc`:
+The theme is generated from the installed Tokyo Night extension plus `overrides.jsonc`, which can also drop Tokyo Night rules by name (`removeTokenColors`):
 
 ```sh
 python3 build.py
